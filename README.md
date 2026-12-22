@@ -21,3 +21,11 @@ Use the `vps-deploy` branch. `main` trails it.
 [AGENTS.md](AGENTS.md) has the project rules and the test commands. It also
 describes the maintainer's own installation (a VPS plus a Mac); those parts do
 not apply to your clone.
+
+To work on the look of the app without a backend, run `npm ci` once and then
+`npm run design`. It serves the real frontend at http://127.0.0.1:5274 (or the
+next free port) and answers every API route with invented data from `design/`.
+Edits made in the page live in memory until the server restarts. Nothing is
+downloaded, searched or written to disk; only the web fonts are fetched from
+Google, as in the normal app. A route without example data returns a 404 and is
+named once in the terminal.
