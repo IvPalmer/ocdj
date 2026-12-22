@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "design": "vite --config vite.design.config.js",
     "build": "vite build",
     "preview": "vite preview"
   },
